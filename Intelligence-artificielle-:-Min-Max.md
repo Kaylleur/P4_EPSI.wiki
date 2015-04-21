@@ -1,5 +1,5 @@
 # Intelligence artificielle
-![Fred-MinMax](http://cdn.meme.am/instances/500x/61485613.jpg)
+
 
 ## Définition
 L'intelligence artificielle est l'intelligence des machines et des logiciels. C'est une discipline scientifique qui recherche des méthodes de création ou simulation de l'intelligence.
@@ -44,3 +44,5 @@ Le nœud A prend donc la valeur 5. Le joueur doit donc jouer le coup l’amenant
 
 
 ## Algorithme
+
+![Fred-MinMax](http://cdn.meme.am/instances/500x/61485613.jpg)
