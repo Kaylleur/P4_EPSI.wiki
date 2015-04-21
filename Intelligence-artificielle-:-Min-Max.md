@@ -1,5 +1,6 @@
 # Intelligence artificielle
-
+Mr Urunuela : "La difficulté du puissance 4, viens surtout de l'IA"
+![Fred-MinMax](https://38.media.tumblr.com/3341b68306cd7640173cb8ae1d64dc0b/tumblr_mozxejqUTN1swqz22o1_500.gif)
 
 ## Définition
 L'intelligence artificielle est l'intelligence des machines et des logiciels. C'est une discipline scientifique qui recherche des méthodes de création ou simulation de l'intelligence.
