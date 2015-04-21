@@ -1,5 +1,5 @@
 # Intelligence artificielle
-![Fred-MinMax](https://lh6.googleusercontent.com/-PldObs7j33c/VTX-V7Foa3I/AAAAAAAAEzk/lwaVGGdOejk/w500-h375-no/61481223.jpg)
+![Fred-MinMax](http://cdn.meme.am/instances/500x/61485613.jpg)
 
 ## Définition
 L'intelligence artificielle est l'intelligence des machines et des logiciels. C'est une discipline scientifique qui recherche des méthodes de création ou simulation de l'intelligence.
