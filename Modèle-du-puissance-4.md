@@ -22,7 +22,7 @@ Cette vérification sera faite grâce à une méthode static 'checkVictory' qui 
 
 ### Space
 Notre monde possède des Space. Un space est un espace qui peut être vide ou remplis d'un jeton jaune ou noir.
-Cela se traduit pas la classe Space qui possède les attributs suivants :+1:
+Cela se traduit pas la classe Space qui possède les attributs suivants :
 - un attribut unique "id"
 - une position en X "x", la largeur
 - une position en Y "y", la hauteur
@@ -31,7 +31,7 @@ Cela se traduit pas la classe Space qui possède les attributs suivants :+1:
 elle possède également une méthode isAvailable() retournant un boolean qui permettra de check si une case est disponible ou non.
 
 ### Player
-La classe Player représente un joueur. Elle possède :+1: 
+La classe Player représente un joueur. Elle possède :
 - un attribut unique "id"
 - un Enum Level comprenant ["No", "Beginner", "Intermediate", "Advanced"] 
 Dans le cas d'un Jeu en mode "Joueur vs Joueur" Ce niveau sera forcément mis à "No". 
