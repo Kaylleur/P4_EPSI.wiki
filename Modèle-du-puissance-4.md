@@ -33,8 +33,11 @@ elle possède également une méthode isAvailable() retournant un boolean qui pe
 La classe Player représente un joueur. Elle possède :
 - un attribut unique "id"
 - un Enum Level comprenant ["No", "Beginner", "Intermediate", "Advanced"] 
+- une liste de Token "tokens"
+
 Dans le cas d'un Jeu en mode "Joueur vs Joueur" Ce niveau sera forcément mis à "No". 
 Dans le cadre du mode "Joueur vs IA" cet énumération nous permettra  de définir le niveau de profondeur que l'on utilisera dans l'algorithme MinMax.
+
 Egalement cette classe définit la procédure placeToken qui prends en paramètre un entier y qui représente la colonne ou le joueur veut placer son jeton.
 
 ### Token
