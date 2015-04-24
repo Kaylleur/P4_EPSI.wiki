@@ -19,7 +19,7 @@ Cette classe aura pour rôle de vérifier sa grille afin de déterminer si un ga
 Elle définit les méthodes :
 - Une fonction checkVictory qui ne prend pas de paramètre en entrée et retourne un boolean
 Cette vérification sera faite grâce à une méthode static 'checkVictory' qui prendra en  paramètre le dernier 'Space' occupé et renverra un boolean.
-- Une fonction getNextSpaceAvailable qui prends en paramètre un entier y et qui retourne un objet Space.
+- Une fonction getNextSpaceAvailable qui prends en paramètre un entier x et qui retourne un objet Space.
 
 ### Space
 Notre monde possède des Space. Un space est un espace qui peut être vide ou remplis d'un jeton jaune ou noir.
