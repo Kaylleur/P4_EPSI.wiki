@@ -2,6 +2,8 @@
 
 ## Diagramme de classe
 
+![Diagramme de classe](http://zupimages.net/up/15/17/vmms.png)
+
 ## Algorithme/Modèle
 
 ### World
