@@ -27,7 +27,7 @@ Cela se traduit pas la classe Space qui possède les attributs suivants :
 - une position en Y "y", la hauteur
 - un Token "content" initialisé à null lorsque la case est vide
 
-elle possède également une méthode isAvailable() retournant un boolean qui permettra de check si une case est disponible ou non.
+- Elle possède également une méthode isAvailable() retournant un boolean qui permettra de check si une case est disponible ou non.
 
 ### Player
 La classe Player représente un joueur. Elle possède :
@@ -37,7 +37,7 @@ La classe Player représente un joueur. Elle possède :
 
 Dans le cas d'un Jeu en mode "Joueur vs Joueur" Ce niveau sera forcément mis à "No". En mode "Joueur vs IA" cet énumération nous permettra  de définir le niveau de profondeur que l'on utilisera dans l'algorithme MinMax.
 
-Egalement cette classe définit la procédure placeToken qui prends en paramètre un entier y qui représente la colonne ou le joueur veut placer son jeton.
+- Egalement cette classe définit la procédure placeToken qui prends en paramètre un entier y qui représente la colonne ou le joueur veut placer son jeton.
 
 ### Token
 La classe Token représente un jeton de puissance 4. il possède:
