@@ -2,7 +2,7 @@
 
 ## Diagramme de classe
 
-![Diagramme de classe](http://zupimages.net/up/15/17/vmms.png)
+![Diagramme de classe](http://zupimages.net/up/15/17/yxpg.png)
 
 ## Algorithme/Modèle
 
