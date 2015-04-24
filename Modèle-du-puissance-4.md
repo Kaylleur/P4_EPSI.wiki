@@ -45,3 +45,6 @@ Dans le cas d'un Jeu en mode "Joueur vs Joueur" Ce niveau sera forcément mis à
 La classe Token représente un jeton de puissance 4. il possède:
 - un attribut unique "id"
 - un Enum Color comprenant ["Jaune", "Rouge"]
+
+###Diagramme d'instance
+![](http://zupimages.net/up/15/17/yo5l.png)
