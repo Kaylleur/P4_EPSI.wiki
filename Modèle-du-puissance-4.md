@@ -10,7 +10,7 @@ Celle-ci se composera de :
 - une hauteur "height" (par défaut 6)
 - une largeur "width" (par défaut 7)
 - un tableau d'objet "Space".
-- un compteur "turn" qui sera notre compteur de tour (il a pour raison d'être de pouvoir faire un undo sur le jeu)
+- un compteur "turn" qui sera notre compteur de tour
 
 Cette classe aura pour rôle de vérifier sa grille afin de déterminer si un gagnant est présent.
 
