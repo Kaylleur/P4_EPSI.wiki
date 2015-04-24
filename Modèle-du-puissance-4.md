@@ -15,7 +15,6 @@ Celle-ci se composera de :
 Cette classe aura pour rôle de vérifier sa grille afin de déterminer si un gagnant est présent.
 
 Elle définit les méthodes :
-- Une procédure placeToken qui prends en paramètre un entier y qui représente la colonne ou le joueur veut placer son jeton.
 - Une fonction checkVictory qui ne prend pas de paramètre en entrée et retourne un boolean
 Cette vérification sera faite grâce à une méthode static 'checkVictory' qui prendra en  paramètre le dernier 'Space' occupé et renverra un boolean.
 - Une fonction getNextSpaceAvailable qui prends en paramètre un entier y et qui retourne un objet Space.
@@ -36,6 +35,7 @@ La classe Player représente un joueur. Elle possède :
 - un Enum Level comprenant ["No", "Beginner", "Intermediate", "Advanced"] 
 Dans le cas d'un Jeu en mode "Joueur vs Joueur" Ce niveau sera forcément mis à "No". 
 Dans le cadre du mode "Joueur vs IA" cet énumération nous permettra  de définir le niveau de profondeur que l'on utilisera dans l'algorithme MinMax.
+Egalement cette classe définit la procédure placeToken qui prends en paramètre un entier y qui représente la colonne ou le joueur veut placer son jeton.
 
 ### Token
 La classe Token représente un jeton de puissance 4. il possède:
